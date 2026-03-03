@@ -1,0 +1,266 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.hero{
+  background-color: #6fbd89;
+  min-height: 100vh;
+  position: relative;
+  overflow: hidden;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 3rem 1.5rem;
+  padding-bottom: 20rem;
+}
+.title{
+  z-index: 2;
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+}
+
+.title h1{
+  font-size: clamp(2.5rem, 6vw, 10rem);
+  font-family: "Chewy", system-ui;
+  color: white;
+}
+
+.title h2{
+  margin-top: 0.75rem;
+  font-size: clamp(1.1rem, 2.5vw, 2rem);
+  font-family: "poppins";
+  color: white;
+}
+
+
+.logo-html,.logo-css,.logo-react,.logo-javascript{
+  position: absolute;
+  z-index: 1;
+  width: clamp(55px, 8vw, 110px);
+  height: auto;
+  opacity: 0.85;
+}
+
+.logo-html{ 
+    top: 8%; 
+    left: 6%; 
+}
+
+.logo-css{ 
+    top: 8%; 
+    right: 6%; 
+}
+
+.logo-react{ 
+    top: 40%; 
+    left: 6%; 
+}
+
+.logo-javascript{ 
+    top: 40%; 
+    right: 6%; 
+}
+
+
+.logo-newyork{
+  position: absolute;
+  bottom: -40px;
+  left: 50%;
+  transform: translateX(-50%);  
+  width: min(950px, 100%);
+  height: auto;
+  z-index: 0;
+}
+
+.resume{
+  background: white;
+  min-height: 100vh;      
+  display: flex;
+  justify-content: center; 
+  align-items: center;     
+  padding: 4rem 1.5rem;    
+  text-align: center;
+}
+
+.about-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+
+}
+
+.about-photo{
+    width: 185px;
+    height: 185px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    box-shadow: 5px 5px 30px black;
+}
+
+.about-title{
+    color: #6fbd89;
+    font-family: poppins;
+    font-weight: 500;
+    font-size: 3rem;
+    text-align: center;
+}
+
+.about-text{
+    text-align: center;
+    font-family: poppins;
+}
+
+.skills-title{
+  display: flex;
+  justify-content: center;
+  color: #6fbd89;
+  font-family: poppins;
+  font-weight: 500;
+  font-size: 3rem;
+  text-align: center;
+  margin-bottom: 100px;
+}
+
+/* design y development*/
+.technical-skills{
+  display: flex;
+}
+
+
+.text-skills{
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  margin-left: 120px;
+}
+
+.html-css-photo{
+  width: 100%;
+  margin-left: 400px;
+  height: auto;
+  max-width: 500px;
+
+}
+
+.title-technical{
+  color: #6fbd89;
+  font-family: poppins;
+  font-weight: 500;
+  font-size: 1.5rem;
+}
+
+.design-skills{
+  font-family: poppins;
+  margin-top: 30px;
+}
+
+/* personal skills*/
+
+.personal-skills{
+  display: flex;
+  margin-top: 200px;
+}
+
+.text-personal-skills{
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  margin-left: 190px;
+}
+
+.personal-skills-photo{
+  width: 100%;
+  margin-left: 400px;
+  height: auto;
+  max-width: 500px;
+}
+
+.title-personal{
+  color: #6fbd89;
+  font-family: poppins;
+  font-weight: 500;
+  font-size: 1.5rem;
+}
+
+.names-skills{
+  font-family: poppins;
+  margin-top: 30px;
+}
+
+.contact{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.contact-title{
+  justify-content: center;
+  color: #6fbd89;
+  font-family: poppins;
+  font-weight: 500;
+  font-size: 3rem;
+  text-align: center;
+  margin-top: 100px;
+  margin-bottom: 50px;
+}
+
+.text-contact{
+  justify-content: center;
+  font-family: poppins;
+  text-align: center;
+}
+
+.contact-button{
+  display: inline-block; 
+  padding: 15px 40px; 
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 1.5rem;
+  font-family: poppins;
+  text-align: center;
+  margin-top: 100px;
+  margin-bottom: 100px;
+  text-decoration: none; 
+  background-color: #6fbd89;
+  border-radius: 50px;
+}
+
+.lista-container{
+  display: flex;
+  justify-content: center;
+  list-style-type: none; 
+  flex-direction: row;
+  padding: 0;
+  margin: 0;
+  column-gap: 50px;
+  color: black;
+  font-family: poppins;
+  text-decoration: none;
+}
+
+.lista-container a{
+  color: black;
+  text-decoration: none;
+}
+
+.copyright{
+  display: flex;
+  justify-content: center;
+  color: white;
+  font-family: poppins;
+  padding-top: 50px;
+}
+
+.footer-container{
+  background-color: #6fbd89;
+  padding: 50px;
+}
